@@ -1,0 +1,325 @@
+ body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: white;
+  }
+
+  /* Sidebar with gradient, shadows, rounded right corners, and hidden scrollbar */
+  .sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%);
+    height: 100vh;
+    padding: 15px;
+    box-sizing: border-box;
+    float: left;
+    box-shadow: 3px 0 10px rgba(0, 0, 0, 0.75);
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    overflow-y: auto;
+
+    /* Hide scrollbar for Chrome, Safari, Opera */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .sidebar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Logo and avatar glow */
+  .logo,
+  .avatar {
+    filter: drop-shadow(0 0 4px rgba(255, 0, 0, 0.8));
+  }
+
+  /* Logo styling */
+  .logo {
+    background: red;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    display: block;
+    margin-bottom: 15px;
+    background-image: url('assets/profile.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  /* Sidebar text styling */
+  .logo-text {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .slogan {
+    text-align: center;
+    font-size: 12px;
+    color: #ff4c4c;
+    margin-bottom: 25px;
+  }
+
+  /* Quick Links and More About sections font */
+  .quick-links,
+  .more-about {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .quick-links h3,
+  .more-about h3 {
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  /* Lists for sidebar */
+  .quick-links ul,
+  .more-about ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  /* Sidebar list items */
+  .quick-links li,
+  .more-about li {
+    margin: 10px 0;
+    cursor: pointer;
+    color: #bbb;
+    padding: 6px 12px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .quick-links li:hover,
+  .more-about li:hover {
+    color: white;
+    background-color: rgba(255, 74, 74, 0.4);
+  }
+
+  .quick-links li:active,
+  .quick-links li.active {
+    border-bottom: 3px solid #ff4c4c;
+    color: #ff4c4c;
+    font-weight: 700;
+    padding-bottom: 8px;
+  }
+
+  /* Topbar */
+  .topbar {
+    height: 60px;
+    background: #1a1a1a;
+    margin-left: 260px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    box-sizing: border-box;
+    justify-content: space-between;
+  }
+
+  .topbar input[type='search'] {
+    width: 50%;
+    height: 30px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background: #000;
+    border: none;
+  }
+
+  .topbar .btns {
+    display: flex;
+    gap: 10px;
+  }
+
+  .topbar button {
+    background: red;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .topbar .avatar {
+    width: 40px;
+    height: 40px;
+    background-image: url('assets/profile.png');
+    background-size: cover;
+    border-radius: 50%;
+    filter: drop-shadow(0 0 4px rgba(255, 0, 0, 0.8));
+  }
+
+  /* Content area */
+  .content {
+    margin-left: 260px;
+    padding: 20px;
+  }
+
+  /* Hero section styles */
+  .hero-section {
+    width: 100%;
+    margin-bottom: 26px;
+    border-radius: 24px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .hero-section::-webkit-scrollbar {
+    display: none;
+  }
+  .hero-section {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .hero-banner {
+    width: 100%;
+    height: 410px;
+    background-image: url('assets/hero.png'); /* Your hero banner image */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 24px;
+    box-shadow: 0 6px 36px rgba(60, 30, 1, 0.4);
+    position: relative;
+  }
+
+  /* Menu grid */
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  /* Food card */
+  .food-card {
+    background: #222;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #480000;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .food-card img {
+    max-width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  .food-info {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  .add-btn {
+    cursor: pointer;
+    background: #333;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Base styles unchanged from your code... */
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  /* Sidebar collapses to smaller width or overlays */
+  .sidebar {
+    width: 200px;
+  }
+  .content {
+    margin-left: 200px;
+    padding: 15px;
+  }
+  .topbar {
+    margin-left: 200px;
+  }
+  .menu-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+  .hero-banner {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Sidebar overlays or becomes hidden, topbar and content full width */
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    height: 100vh;
+    z-index: 1000;
+    background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+  }
+  .sidebar.show {
+    transform: translateX(0);
+  }
+  .content {
+    margin-left: 0;
+    padding: 15px 10px 30px 10px;
+  }
+  .topbar {
+    margin-left: 0;
+  }
+  .topbar input[type="search"] {
+    width: 60%;
+  }
+  .menu-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+  }
+  .food-card img {
+    height: 130px;
+  }
+  .hero-banner {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Mobile full screen, topbar stacks */
+  .topbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 10px 5px 10px;
+    gap: 10px;
+  }
+  .topbar input[type="search"] {
+    width: 100%;
+    height: 35px;
+  }
+  .topbar .btns {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .menu-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+  }
+  .food-card img {
+    height: 110px;
+  }
+  .hero-banner {
+    height: 180px;
+  }
+}
+
+/* Optional: show/hide sidebar toggle button and JS to open sidebar on small screens could be added */
